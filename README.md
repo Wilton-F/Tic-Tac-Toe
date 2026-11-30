@@ -50,13 +50,15 @@ Acesse **http://localhost:5173** no navegador.
 
 ## 👥 Equipe
 
-| Nome | Papel | Contribuições |
-|---|---|---|
-| Wilton Ferreira | Scrum Master | Organização de tarefas, acompanhamento, PRs |
-| A preencher | Desenvolvedor | Implementação do componente Board e lógica de vitória |
-| A preencher | Desenvolvedor | Implementação do componente Square e estilização |
-| A preencher | Testador | Plano de testes, execução dos cenários T01–T05 |
-| A preencher | Testador | Execução dos cenários T06–T09, relato de bugs |
+| Nome | Matricula | Papel | Contribuições |
+|---|---|---|---|
+| Wilton Ferreira | 01904543 | Scrum Master | Organização de tarefas, acompanhamento, PRs |
+| Gilberto José de Oliveira Neto | 01887182 | Desenvolvedor | Implementação do componente Board e lógica de vitória |
+| Emmanuel Matheus Dias da Silva Freitas | 01893101 | Desenvolvedor | Implementação do componente Square e estilização |
+| Guilherme Marques Pereira da Silva | 01893731 | Testador | Plano de testes, execução dos cenários T01–T05 |
+| Higor da silva dantas | 01909267 | Testador | Execução dos cenários T06–T09, relato de bugs |
+| Eduardo Lucas Dias da Silva | 01530885 | Documentador | Documentação e relatorios |
+
 
 ## 🌿 Processo Git
 
