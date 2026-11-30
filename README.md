@@ -52,7 +52,7 @@ Acesse **http://localhost:5173** no navegador.
 
 | Nome | Papel | Contribuições |
 |---|---|---|
-| A preencher | Scrum Master | Organização de tarefas, acompanhamento, PRs |
+| Wilton Ferreira | Scrum Master | Organização de tarefas, acompanhamento, PRs |
 | A preencher | Desenvolvedor | Implementação do componente Board e lógica de vitória |
 | A preencher | Desenvolvedor | Implementação do componente Square e estilização |
 | A preencher | Testador | Plano de testes, execução dos cenários T01–T05 |
